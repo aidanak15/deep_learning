@@ -1,0 +1,8 @@
+Measurement,Value
+Total test rows,424612.0
+Test rows with training feature copies,103775.0
+Test rows with matching features and target,103740.0
+Unique shared feature vectors,35638.0
+Validation rows with training copies,103706.0
+Test overlap (%),24.439959304023436
+Validation overlap (%),24.42376669469232
