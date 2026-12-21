@@ -1,0 +1,20 @@
+day,Label,Rows,Exact duplicates,Conflicting rows,NaN,Infinity,Negative values,Encoding issues
+Friday,BENIGN,414322,19229,22,47,731,426754,0
+Friday,Bot,1966,13,0,0,20,0,0
+Friday,DDoS,128027,11,6,0,4,46553,0
+Friday,PortScan,158930,68111,1053,0,252,71,0
+Monday,BENIGN,529918,36991,33,64,810,524256,0
+Thursday,BENIGN,456752,61750,629,38,646,451737,0
+Thursday,Infiltration,36,0,0,0,0,4,0
+Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0,0,0,1507
+Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0,0,0,21
+Thursday,Web Attack ï¿½ XSS,652,0,0,0,0,17,652
+Tuesday,BENIGN,432074,34545,33,201,321,455826,0
+Tuesday,FTP-Patator,7938,2005,0,0,6,1498,0
+Tuesday,SSH-Patator,5897,2678,0,0,0,14,0
+Wednesday,BENIGN,440031,46902,49,59,637,464959,0
+Wednesday,DoS GoldenEye,10293,11,0,0,0,2587,0
+Wednesday,DoS Hulk,231073,58224,5317,949,949,67227,0
+Wednesday,DoS Slowhttptest,5499,271,0,0,0,3172,0
+Wednesday,DoS slowloris,5796,422,2,0,0,1642,0
+Wednesday,Heartbleed,11,0,0,0,0,4,0

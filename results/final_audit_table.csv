@@ -1,0 +1,16 @@
+Audit Finding,Count,Conclusion
+Total flows,2830743,All eight CSV files combined.
+Features,78,Raw numerical network flow features.
+Unique labels,15,Original labels retained for attack analysis.
+Exact duplicates,331200,Remove before splitting to prevent leakage.
+Conflicting vectors,719,Identical features have different labels.
+Conflicting rows,7144,Require a consistent conflict policy.
+NaN values,1358,Impute using training data only.
+Positive Infinity,4376,Replace with missing values before imputation.
+Negative Infinity,0,Check for invalid numerical values.
+Negative values,2446321,Investigate possible sentinel values.
+Affected negative columns,13,Apply feature-specific treatment.
+Constant features,8,Identify and remove constants using train only.
+Identical feature pairs,35,Remove redundant copies before deduplication.
+Encoding issues,3,Repair corrupted web attack labels.
+Rows with encoding issues,2180,Preserve attack categories during repair.
