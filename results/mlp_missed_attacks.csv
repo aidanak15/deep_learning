@@ -1,0 +1,15 @@
+Attack Type,False Negatives
+DoS Hulk,154
+Bot,86
+DDoS,31
+SSH-Patator,30
+DoS GoldenEye,22
+Web Attack - Brute Force,21
+PortScan,10
+DoS Slowhttptest,9
+Web Attack - XSS,7
+DoS slowloris,6
+FTP-Patator,5
+Infiltration,4
+Web Attack - SQL Injection,2
+Heartbleed,1
